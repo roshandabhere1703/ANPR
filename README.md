@@ -70,5 +70,4 @@ PYTHONDONTWRITEBYTECODE=1 uvicorn main:app --host 0.0.0.0 --port 5000
 - API key can be passed through `X-API-Key` header or secure cookie.
 - Uploads are restricted by extension (`.jpg`, `.jpeg`, `.png`) and size (`MAX_UPLOAD_BYTES`).
 - Uploaded files are auto-removed after 24 hours by background cleanup scheduler.
-# anpr
-# anpr
+
